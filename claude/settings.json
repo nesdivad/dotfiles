@@ -25,25 +25,7 @@
     ]
   },
   "sandbox": {
-    "enabled": false,
-    "autoAllowBashIfSandboxed": true,
-    "network": {
-      "allowedDomains": [
-        "github.com",
-        "*.github.com",
-        "*.githubusercontent.com",
-        "registry.npmjs.org",
-        "api.nuget.org",
-        "*.nuget.org"
-      ]
-    },
-    "filesystem": {
-      "allowWrite": [
-        "~/.cache",
-        "~/.npm",
-        "~/.nuget"
-      ]
-    }
+    "enabled": false
   },
   "statusLine": {
     "type": "command",
