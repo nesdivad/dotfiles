@@ -1,0 +1,45 @@
+{
+  "network": {
+    "allowedDomains": [
+      "api.anthropic.com",
+      "statsig.anthropic.com",
+      "console.anthropic.com",
+      "platform.claude.com",
+      "claude.ai",
+      "*.claude.ai",
+      "sentry.io",
+      "*.sentry.io",
+      "github.com",
+      "*.github.com",
+      "*.githubusercontent.com",
+      "registry.npmjs.org",
+      "api.nuget.org",
+      "*.nuget.org"
+    ],
+    "deniedDomains": []
+  },
+  "filesystem": {
+    "denyRead": [
+      "~/.ssh",
+      "~/.aws",
+      "~/.azure",
+      "~/.kube",
+      "~/.gnupg"
+    ],
+    "allowRead": [],
+    "allowWrite": [
+      ".",
+      "~/.claude",
+      "~/.claude.json",
+      "~/.config/claude",
+      "~/.cache",
+      "~/.npm",
+      "~/.nuget",
+      "/tmp"
+    ],
+    "denyWrite": [
+      ".env",
+      ".git/hooks"
+    ]
+  }
+}

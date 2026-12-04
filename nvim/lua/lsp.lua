@@ -71,8 +71,9 @@ vim.api.nvim_create_autocmd("LspAttach", {
         map("n", "gD", vim.lsp.buf.declaration, "LSP: Declaration")
         map("n", "gd", vim.lsp.buf.definition, "LSP: Definition")
         map("n", "gt", vim.lsp.buf.type_definition, "LSP: Type definition")
-        map("n", "gi", vim.lsp.buf.implementation, "LSP: Implementation")
-        map("n", "gr", vim.lsp.buf.references, "LSP: References")
+        local fzf = require("fzf-lua")
+        map("n", "gi", fzf.lsp_implementations, "LSP: Implementation")
+        map("n", "gr", fzf.lsp_references, "LSP: References")
 
         -- Docs
         map("n", "K", vim.lsp.buf.hover, "LSP: Hover")
@@ -81,9 +82,10 @@ vim.api.nvim_create_autocmd("LspAttach", {
         -- Actions
         map("n", "<leader>ca", vim.lsp.buf.code_action, "LSP: Code action")
         map("n", "<leader>rn", vim.lsp.buf.rename, "LSP: Rename")
-        map("n", "<leader>ss", vim.lsp.buf.workspace_symbol, "LSP: Symbol search")
-        map("n", "<leader>ic", vim.lsp.buf.incoming_calls, "LSP: List call sites")
-        map("n", "<leader>oc", vim.lsp.buf.outgoing_calls, "LSP: List outgoing calls")
+        map("n", "<leader>ss", fzf.lsp_live_workspace_symbols, "LSP: Symbol search")
+        map("n", "<leader>fS", fzf.lsp_document_symbols, "LSP: Document symbols")
+        map("n", "<leader>ic", fzf.lsp_incoming_calls, "LSP: List call sites")
+        map("n", "<leader>oc", fzf.lsp_outgoing_calls, "LSP: List outgoing calls")
 
         map("n", "<leader>ih", function()
             local enabled = vim.lsp.inlay_hint.is_enabled({ bufnr = bufnr })

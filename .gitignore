@@ -1,1 +1,10 @@
 .env
+
+# Claude Code local/secret files
+.credentials.json
+settings.local.json
+.claude/
+
+# Editor
+.idea/
+.vscode/

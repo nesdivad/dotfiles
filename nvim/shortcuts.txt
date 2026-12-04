@@ -89,7 +89,15 @@ Pressing ':' in visual mode fills in ":'<,'>" automatically:
 - '<Leader>fb': Open buffers
 - '<Leader>fo': Latest opened files
 - '<Leader>fh': Help tags
-- '<Leader>fc': Grep current word
+- '<Leader>fc': Grep current word (visual: grep selection)
+- '<Leader>fr': Resume last picker
+- '<Leader>fk': Search keymaps
+- '<Leader>fd': Diagnostics in current buffer
+- '<Leader>fD': Diagnostics in workspace
+- '<Leader>fq': Quickfix list
+- '<Leader>f:': Command history
+- '<Leader>fG': Git status
+- '<Leader>?': Search this file
 
 # LSP
 
@@ -110,10 +118,12 @@ Pressing ':' in visual mode fills in ":'<,'>" automatically:
 
 - '<Leader>ca': Code action
 - '<Leader>rn': Rename symbol
-- '<Leader>ss': Workspace symbol search
+- '<Leader>ss': Workspace symbol search (live)
+- '<Leader>fS': Document symbols
 - '<Leader>ic': List incoming calls (call sites)
 - '<Leader>oc': List outgoing calls
 - '<Leader>ih': Toggle inlay hints (current buffer)
+- '<Leader>td': Toggle diagnostics (all buffers)
 
 # Misc.
 

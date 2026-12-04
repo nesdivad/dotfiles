@@ -2,6 +2,7 @@ fzf
 git
 git-all
 grep
+jq
 less
 mawk
 mount
