@@ -9,6 +9,8 @@ rex.bind("ctrl+a>-", "pane.split", { direction = "down" })              -- ~/.tm
 rex.bind("ctrl+a>n", "client.tab.next")
 rex.bind("ctrl+a>p", "client.tab.previous")
 rex.bind("ctrl+a>,", "client.tab.rename")
+rex.bind("ctrl+a>[", "pane.copy_mode.enter")
+rex.bind("ctrl+a>alt+8", "pane.copy_mode.enter")                        -- [ on a Norwegian keyboard
 
 
 -- iTerm2 Default profile: hex codes of one key
