@@ -10,7 +10,27 @@
       "Bash(git show *)",
       "Bash(git branch)",
       "Bash(rg *)",
-      "Bash(ls *)"
+      "Bash(ls *)",
+      "Bash(rex ls)",
+      "Bash(rex list)",
+      "Bash(rex whoami)",
+      "Bash(rex keymap)",
+      "Bash(rex keymap *)",
+      "Bash(rex actions)",
+      "Bash(rex actions *)",
+      "Bash(rex config check)",
+      "Bash(rex client ls)",
+      "Bash(rex client list)",
+      "Bash(rex session ls *)",
+      "Bash(rex session list *)",
+      "Bash(rex session inspect *)",
+      "Bash(rex window ls *)",
+      "Bash(rex window list *)",
+      "Bash(rex window inspect *)",
+      "Bash(rex block ls *)",
+      "Bash(rex block list *)",
+      "Bash(rex block inspect *)",
+      "Bash(rex block types *)"
     ],
     "deny": [
       "Read(~/.ssh/**)",
@@ -25,7 +45,29 @@
     ]
   },
   "sandbox": {
-    "enabled": false
+    "enabled": true,
+    "autoAllowBashIfSandboxed": true,
+    "excludedCommands": ["rex", "rex *"],
+    "filesystem": {
+      "allowWrite": [
+        "~/.cache",
+        "~/.npm",
+        "~/.nuget",
+        "~/.local/share/pnpm",
+        "~/Library/pnpm"
+      ],
+      "denyWrite": [".git/hooks"]
+    },
+    "network": {
+      "allowedDomains": [
+        "github.com",
+        "*.github.com",
+        "*.githubusercontent.com",
+        "registry.npmjs.org",
+        "api.nuget.org",
+        "*.nuget.org"
+      ]
+    }
   },
   "statusLine": {
     "type": "command",
