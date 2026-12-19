@@ -1,9 +1,12 @@
 # Global preferences
 
 ## Environment
-- Linux (WSL2) with bash
-- Editor: Neovim. Terminal: Windows Terminal, usually inside tmux (prefix C-a).
+- Two machines; check the platform before assuming either:
+  - Linux (WSL2) with bash. Terminal: Windows Terminal, usually inside tmux (prefix C-a).
+  - macOS with zsh. Terminal: Rex, with tmux-like bindings (prefix C-a), config in ~/git/dotfiles/rex. Packages via Homebrew.
+- Editor: Neovim.
 - Dotfiles live in ~/git/dotfiles.
+- Config under ~/.claude, ~/.config/nvim and ~/.config/rex is symlinked from ~/git/dotfiles. Edit the files in the repo, never replace a symlink with a regular file.
 - Always use pnpm over npm
 - 'tasks' is a CLI-tool used heavily for managing tasks across projects. Run 'tasks -h' to see documentation.
 
