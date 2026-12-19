@@ -33,3 +33,6 @@
 	conflictStyle = zdiff3
 [pull]
 	rebase = true
+# Machine-specific settings (credential helper, signing key, editor, lfs). Last, so it can override.
+[include]
+	path = ~/.gitconfig.local
