@@ -8,7 +8,7 @@
 - Dotfiles live in ~/git/dotfiles.
 - Config under ~/.claude, ~/.config/nvim and ~/.config/rex is symlinked from ~/git/dotfiles. Edit the files in the repo, never replace a symlink with a regular file.
 - Always use pnpm over npm
-- 'tasks' is a CLI-tool used heavily for managing tasks across projects. Run 'tasks -h' to see documentation.
+- 'tasks' is a CLI-tool used heavily for managing tasks across projects. See the tasks skill.
 
 ## Communication
 - Answer in Norwegian when I write in Norwegian. Code, comments and commit messages in English.

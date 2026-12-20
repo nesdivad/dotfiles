@@ -41,7 +41,9 @@
       "Read(./.env)",
       "Read(./.env.*)",
       "Edit(./.env)",
-      "Edit(./.env.*)"
+      "Edit(./.env.*)",
+      "Bash(gh)",
+      "Bash(gh *)"
     ]
   },
   "sandbox": {
@@ -54,14 +56,13 @@
         "~/.npm",
         "~/.nuget",
         "~/.local/share/pnpm",
-        "~/Library/pnpm"
+        "~/Library/pnpm",
+        "~/.tasks"
       ],
       "denyWrite": [".git/hooks"]
     },
     "network": {
       "allowedDomains": [
-        "github.com",
-        "*.github.com",
         "*.githubusercontent.com",
         "registry.npmjs.org",
         "api.nuget.org",
