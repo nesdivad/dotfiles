@@ -68,7 +68,6 @@
     "autoAllowBashIfSandboxed": true,
     "network": {
       "allowedDomains": [
-        "*.githubusercontent.com",
         "registry.npmjs.org",
         "api.nuget.org",
         "*.nuget.org"

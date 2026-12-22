@@ -1,5 +1,5 @@
 vim.pack.add({
-    { src = "https://github.com/windwp/nvim-autopairs", event = "InsertEnter" }
+    { src = "https://github.com/windwp/nvim-autopairs" }
 })
 
 require("nvim-autopairs").setup({
