@@ -7,7 +7,7 @@ local basedpyright = "basedpyright"
 local terraform = "terraformls"
 local clangd = "clangd"
 local svelte = "svelte"
-local typescript = "ts_ls"
+local typescript = "tsc"
 local gopls = "gopls"
 local luals = "lua_ls"
 local roslyn = "roslyn"
@@ -167,15 +167,18 @@ lsp_config(svelte, {
 lsp_config(typescript, {
     capabilities = capabilities,
     settings = {
-        typescript = {
+        ["js/ts"] = {
             inlayHints = {
-                includeInlayParameterNameHints = "all",
-                includeInlayFunctionParameterTypeHints = true,
-            },
-        },
-        javascript = {
-            inlayHints = {
-                includeInlayParameterNameHints = "all",
+                parameterNames = {
+                    enabled = "all", -- "none" | "literals" | "all"
+                    suppressWhenArgumentMatchesName = false,
+                },
+                parameterTypes = { enabled = true },
+                -- på som standard, sett til false om det blir for mye
+                variableTypes = { enabled = false },
+                propertyDeclarationTypes = { enabled = false },
+                functionLikeReturnTypes = { enabled = false },
+                enumMemberValues = { enabled = false },
             },
         },
     },

@@ -1,5 +1,5 @@
 vim.pack.add({
-    { src = "https://github.com/neovim/nvim-lspconfig", version = "v2.5.0" },
+    { src = "https://github.com/neovim/nvim-lspconfig", version = "v2.14.0" },
     { src = "https://github.com/mason-org/mason.nvim" }
 })
 

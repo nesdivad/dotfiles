@@ -27,9 +27,9 @@
       "src": "https://github.com/windwp/nvim-autopairs"
     },
     "nvim-lspconfig": {
-      "rev": "5bfcc89fd155b4ffc02d18ab3b7d19c2d4e246a7",
+      "rev": "f196f193519c804a86a0bf84d31663c3e80f6625",
       "src": "https://github.com/neovim/nvim-lspconfig",
-      "version": "'v2.5.0'"
+      "version": "'v2.14.0'"
     },
     "nvim-web-devicons": {
       "rev": "ff24e6b2dca4468aceb55418aa6938273dadb8eb",
