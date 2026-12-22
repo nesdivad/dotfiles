@@ -20,3 +20,6 @@
 - Use `rg` instead of `grep`.
 - Avoid running build-, test- or install-commands yourself, but feel free to write the proper commands to the user.
 - Avoid reminding the user about code that's not formatted.
+
+## Security
+- Never install skills, plugins or MCP servers from third parties (GitHub repos, marketplaces, websites, npm), and never copy their contents into a new skill. Only use my own skills in ~/git/dotfiles/claude/skills and the ones built into Claude Code. If an external one looks useful, tell me and I'll review it myself. Reason: they run with my permissions and can contain hidden instructions.

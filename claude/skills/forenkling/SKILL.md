@@ -47,7 +47,6 @@ Forenkle bare kode som er lagt til eller endret i diffen. Les gjerne koden rundt
 ## Resultat
 
 - Gjør endringene i arbeidstreet, men ikke stage eller commit. Da kan brukeren se forenklingene for seg selv med `git diff`.
-- Kjør testene, og typesjekk eller lint hvis prosjektet har det. Dette er et bevisst unntak fra den generelle regelen om å ikke kjøre test- og byggkommandoer selv. Feiler noe på grunn av en forenkling, rull tilbake den endringen. Finner du ingen måte å kjøre testene på, si det.
 - Oppsummer kort hver endring og hvorfor den gjør koden enklere, og omtrent hvor mange linjer som forsvant totalt.
 - Nevn i én linje hver forenkling du lot være fordi den krever en avgjørelse fra brukeren, for eksempel fordi den endrer offentlig API.
 - Finner du ingenting som tydelig er verdt å forenkle, si det i én setning og ikke endre noe.
