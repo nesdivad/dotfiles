@@ -1,0 +1,7 @@
+saveExact: true
+minimumReleaseAge: 4320
+
+# pnpm will fail if a package's trust level has decreased compared to previous releases.
+trustPolicy: no-downgrade
+# ignore trust-policy after a given time (this assumes the release is trusted)
+trustPolicyIgnoreAfter: 20160

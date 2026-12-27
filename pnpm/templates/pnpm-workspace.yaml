@@ -1,0 +1,9 @@
+minimumReleaseAge: 4320
+minimumReleaseAgeExcludePrune: true
+strictDepBuilds: true
+onlyBuiltDependencies: []
+
+# pnpm will fail if a package's trust level has decreased compared to previous releases.
+trustPolicy: no-downgrade
+# ignore trust-policy after a given time (this assumes the release is trusted)
+trustPolicyIgnoreAfter: 20160
