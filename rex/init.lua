@@ -22,3 +22,11 @@ rex.bind("ctrl+6", "pane.send_key", { key = "ctrl+shift+6" })  -- 0x36-0x40000 -
 rex.bind("ctrl+7", "pane.send_key", { key = "ctrl+shift+-" })  -- 0x37-0x40000 -> 0x1f
 rex.bind("ctrl+8", "pane.send_key", { key = "backspace" })     -- 0x38-0x40000 -> 0x7f
 rex.bind("ctrl+-", "pane.send_key", { key = "ctrl+shift+-" })  -- 0x2d-0x40000 -> 0x1f
+
+-- session restore
+rex.set("resume.trust.claude.dir", "~/git")
+rex.set("resume.trust.claude.flags.--dangerously-skip-permissions", false)
+rex.set("resume.trust.nvim.dir", "~/git")
+rex.set("resume.trust.nvim", {
+    command = { "nvim", "-S", rex.match.under("~/.local/state/nvim/sessions") }
+})
