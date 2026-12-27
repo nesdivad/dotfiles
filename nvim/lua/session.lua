@@ -31,7 +31,7 @@ vim.api.nvim_create_autocmd("SessionWritePost", {
   end,
 })
 
-vim.api.nvim_create_autocmd({ "VimEnter", "BufWinEnter", "BufWritePost", "VimLeavePre", "FocusLost" }, {
+vim.api.nvim_create_autocmd({ "VimEnter", "BufWritePost", "VimLeavePre", "FocusLost" }, {
   nested = true,
   callback = function()
     if not token then
