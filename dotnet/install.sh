@@ -15,6 +15,10 @@ if ! rg -qF "$path_line" "$rc" 2>/dev/null; then
 fi
 
 source="https://pkgs.dev.azure.com/azure-public/vside/_packaging/vs-impl/nuget/v3/index.json"
-version="5.16.0-1.26627.2"
+version="5.16.0-1.26623.1"
 
-dotnet tool install -g roslyn-language-server --prerelease --source "$source" --version "$version"
+if dotnet tool list -g | rg -q '^roslyn-language-server\s'; then
+  dotnet tool update -g roslyn-language-server --source "$source" --version "$version" --allow-downgrade
+else
+  dotnet tool install -g roslyn-language-server --source "$source" --version "$version"
+fi
