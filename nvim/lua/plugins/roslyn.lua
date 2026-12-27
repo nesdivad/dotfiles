@@ -1,5 +1,5 @@
--- Install Roslyn:
--- 'dotnet tool install -g roslyn-language-server --prerelease --source https://pkgs.dev.azure.com/azure-public/vside/_packaging/vs-impl/nuget/v3/index.json'
+-- List Roslyn versions: './dotnet/list-roslyn-versions.sh'
+-- Install Roslyn: './dotnet/install.sh'
 
 vim.pack.add({
   {
