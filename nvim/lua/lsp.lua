@@ -29,10 +29,14 @@ vim.diagnostic.config({
 
 local capabilities = require("blink.cmp").get_lsp_capabilities()
 
+---@class LspAttachArgs : vim.api.keyset.create_autocmd.callback_args
+---@field data vim.event.lspattach.data
+
 vim.api.nvim_create_autocmd("LspAttach", {
-  callback = function(args)
-    local bufnr = args.buf
-    local client = vim.lsp.get_client_by_id(args.data.client_id)
+  ---@param ev LspAttachArgs
+  callback = function(ev)
+    local bufnr = ev.buf
+    local client = vim.lsp.get_client_by_id(ev.data.client_id)
     if not client then
       return
     end
@@ -40,9 +44,15 @@ vim.api.nvim_create_autocmd("LspAttach", {
     if client.server_capabilities and client.server_capabilities.inlayHintProvider then
       vim.lsp.inlay_hint.enable(true, { bufnr = bufnr })
     end
+
+    ---@param mode "n" | "v" | "i"
+    ---@param lhs string|string[]
+    ---@param rhs string|function
+    ---@param desc string?
     local function map(mode, lhs, rhs, desc)
-      vim.keymap.set(mode, lhs, rhs, { buffer = bufnr, noremap = true, silent = true, desc = desc })
+      vim.keymap.set(mode, lhs, rhs, { buffer = bufnr, silent = true, desc = desc })
     end
+
     map("n", "gD", vim.lsp.buf.declaration, "LSP: Declaration")
     map("n", "gd", vim.lsp.buf.definition, "LSP: Definition")
     map("n", "gt", vim.lsp.buf.type_definition, "LSP: Type definition")

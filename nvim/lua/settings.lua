@@ -1,26 +1,25 @@
-local vim = vim
 -- settings
-vim.opt.termguicolors = true
-vim.opt.expandtab = true
-vim.opt.tabstop = 4
-vim.opt.shiftwidth = 4
+vim.o.termguicolors = true
+vim.o.expandtab = true
+vim.o.tabstop = 4
+vim.o.shiftwidth = 4
 
-vim.opt.number = true
-vim.opt.relativenumber = true
+vim.o.number = true
+vim.o.relativenumber = true
 
-vim.opt.splitbelow = true
-vim.opt.splitright = true
+vim.o.splitbelow = true
+vim.o.splitright = true
 
-vim.opt.wrap = false
-vim.opt.clipboard = "unnamedplus"
+vim.o.wrap = false
+vim.o.clipboard = "unnamedplus"
 
-vim.opt.scrolloff = 15
-vim.opt.sidescrolloff = 5
+vim.o.scrolloff = 15
+vim.o.sidescrolloff = 5
 
-vim.opt.virtualedit = "block"
-vim.opt.inccommand = "split"
+vim.o.virtualedit = "block"
+vim.o.inccommand = "split"
 
-vim.opt.ignorecase = true
+vim.o.ignorecase = true
 
 vim.g.mapleader = " "
 vim.g.maplocalleader = "\\"

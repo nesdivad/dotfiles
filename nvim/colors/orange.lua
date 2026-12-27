@@ -87,6 +87,28 @@ hl(0, "@property", { fg = c.fg })
 hl(0, "@parameter", { fg = c.accent2 })
 hl(0, "@punctuation", { fg = c.comment })
 
+-- Lua (treesitter)
+hl(0, "@variable.builtin.lua", { fg = c.rust, italic = true }) -- self
+hl(0, "@constant.builtin.lua", { fg = c.rust }) -- nil, _VERSION
+hl(0, "@boolean.lua", { fg = c.rust })
+hl(0, "@number.lua", { fg = c.rust })
+hl(0, "@module.builtin.lua", { fg = c.yellow }) -- string, table, math, ...
+hl(0, "@function.builtin.lua", { fg = c.accent2, italic = true }) -- print, require, pairs, ...
+hl(0, "@function.method.call.lua", { fg = c.accent2 })
+hl(0, "@variable.parameter.lua", { fg = c.blue_cyan, italic = true })
+hl(0, "@variable.member.lua", { fg = c.blue })
+hl(0, "@keyword.function.lua", { fg = c.accent, italic = true })
+hl(0, "@keyword.return.lua", { fg = c.accent, italic = true })
+hl(0, "@keyword.operator.lua", { fg = c.accent }) -- and, or, not
+hl(0, "@keyword.coroutine.lua", { fg = c.accent, italic = true })
+hl(0, "@label.lua", { fg = c.accent2 }) -- ::label::
+hl(0, "@comment.documentation.lua", { fg = c.comment, italic = true }) -- ---@param osv.
+
+-- Lua (lua_ls semantic tokens)
+hl(0, "@lsp.typemod.variable.global.lua", { fg = c.yellow }) -- vim, globale variabler
+hl(0, "@lsp.typemod.variable.defaultLibrary.lua", { fg = c.yellow })
+hl(0, "@lsp.typemod.function.defaultLibrary.lua", { fg = c.accent2, italic = true })
+
 -- json
 hl(0, "jsonKeyword", { fg = c.accent })
 hl(0, "jsonString", { fg = c.green })

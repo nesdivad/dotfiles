@@ -1,7 +1,6 @@
 bubblewrap
 fzf
 git
-git-all
 grep
 jq
 less

@@ -2,6 +2,7 @@ vim.cmd("syntax enable")
 
 local treesitter_group = vim.api.nvim_create_augroup("TreesitterHighlight", { clear = true })
 
+---@param bufnr integer
 local function start_treesitter(bufnr)
   if vim.bo[bufnr].buftype ~= "" then
     return
