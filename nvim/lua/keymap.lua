@@ -4,7 +4,7 @@ vim.keymap.set("n", "<leader>e", "<CMD>Neotree toggle reveal<CR>")
 -- Diagnostics
 vim.keymap.set("n", "<leader>cd", vim.diagnostic.open_float, { desc = "Open diagnostics window" })
 vim.keymap.set("n", "<leader>td", function()
-    vim.diagnostic.enable(not vim.diagnostic.is_enabled())
+  vim.diagnostic.enable(not vim.diagnostic.is_enabled())
 end, { desc = "Toggle diagnostics" })
 
 local fzf = require("fzf-lua")
@@ -25,11 +25,11 @@ vim.keymap.set("n", "<leader>fq", fzf.quickfix, { desc = "Fzf quickfix list" })
 vim.keymap.set("n", "<leader>f:", fzf.command_history, { desc = "Fzf command history" })
 vim.keymap.set("n", "<leader>fG", fzf.git_status, { desc = "Fzf git status" })
 vim.keymap.set("n", "<leader>?", function()
-    fzf.grep({
-        search = "",
-        search_paths = { vim.fn.stdpath("config") .. "/shortcuts.txt" },
-        prompt = "Shortcuts> ",
-    })
+  fzf.grep({
+    search = "",
+    search_paths = { vim.fn.stdpath("config") .. "/shortcuts.txt" },
+    prompt = "Shortcuts> ",
+  })
 end, { desc = "Fzf search shortcuts.txt" })
 
 -- trigger InsertLeave events
