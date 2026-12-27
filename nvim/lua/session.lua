@@ -22,7 +22,7 @@ vim.api.nvim_create_autocmd("SessionWritePost", {
 
         -- this process is Nvim's server. The terminal run its parent, the TUI.
         local body = ("pid=%d:time=%d:argv=%s"):format(
-            vim.uv.os_getpid(), os.time(), table.concat(argv, ",")
+            vim.uv.os_getppid(), os.time(), table.concat(argv, ",")
         )
         local mac = vim.fn.sha256(body..":"..token)
         io.stderr:write("\27]7577;", body, ":mac=", mac, "\27\\")
