@@ -26,4 +26,14 @@ link claude/CLAUDE.md    "$HOME/.claude/CLAUDE.md"
 link claude/settings.json "$HOME/.claude/settings.json"
 link claude/statusline.sh "$HOME/.claude/statusline.sh"
 
+# pnpm start
+if [ "$(uname)" == "Darwin" ]; then
+    pnpm_config_dir="$HOME/Library/Preferences/pnpm"
+else
+    pnpm_config_dir="${XDG_CONFIG_HOME:-$HOME/.config}/pnpm"
+fi
+
+link pnpm "$pnpm_config_dir"
+#pnpm end
+
 "$repo/claude/link-skills.sh"
