@@ -8,3 +8,7 @@ settings.local.json
 # Editor
 .idea/
 .vscode/
+
+# pnpm, npm
+auth.ini
+.npmrc
