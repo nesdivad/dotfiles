@@ -9,6 +9,10 @@ rex.bind("ctrl+a>p", "client.tab.previous")
 rex.bind("ctrl+a>,", "client.tab.rename")
 rex.bind("ctrl+a>[", "pane.copy_mode.enter")
 rex.bind("ctrl+a>alt+8", "pane.copy_mode.enter")
+rex.bind("ctrl+a>h", "pane.focus.left")
+rex.bind("ctrl+a>j", "pane.focus.down")
+rex.bind("ctrl+a>k", "pane.focus.up")
+rex.bind("ctrl+a>l", "pane.focus.right")
 
 -- iTerm2 Default profile: hex codes of one key
 rex.bind("ctrl+2", "pane.send_key", { key = "ctrl+shift+2" })
